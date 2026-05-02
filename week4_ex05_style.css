@@ -1,0 +1,128 @@
+html{
+  /*For a scrollable "one-page" effect */
+  scroll-behavior: smooth;
+  /* Circle gradient background */
+  background: radial-gradient(circle, #daf0f7, #a8b5e0);
+  min-height: 100vh; /* Ensures the background covers the whole screen and is dynamic */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/*Navigation Bar Styling*/
+.nav-bar {
+  position: fixed; /* fixed position at the top */
+  top: 0;
+  width: 100%;
+  background-color: #333;
+  padding: 15px;
+  display: flex; /* makes the container a block-level element, taking up the full width available*/
+  justify-content: center; /*make the nav bar horizontally cetered - so all my nav tabs will move from the ceter out*/
+  gap: 20px; /*gap between components*/ 
+}
+
+.nav-bar a{
+  color: white;
+  text-decoration: none; /*removes underline*/
+}
+.navcylin {
+  padding: 10px 25px;
+  background-color: #a8b5e0;
+  border-radius: 60px; /*placing nav links in rounded cylinders*/
+}
+
+.nav-bar a:hover {
+  text-decoration: underline;
+}
+
+/* Home Page Styling */
+#home {
+   /*ensuring all writing begins in the middle of the page*/
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.caption {
+  font-size: 12px;
+}
+/*Headings*/
+h1 {
+  color: #2c3e50;
+  font-size: 24px;
+}
+h2 {
+  color: #2c3e50;
+  font-size: 20px;
+  text-align: center;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Article Display */
+
+.phone, .computer {
+  display: flex; /*enables flexbox layout model, allowing you to arrange your elements in rows or columns*/
+  align-items: center; /*items will begin from the center of the page out*/
+  background: #cedfeb;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 20px;
+  max-width: 800px;
+}
+
+.computer img {
+  max-width: 250px;
+  height: auto;
+  background: transparent;
+  margin-left: 200px;  
+}
+
+.phone img {
+  max-width: 100px;
+  height: auto;
+  background: transparent;
+  margin-left: 250px
+}
+
+#phone_about, #desktop_about {
+  display: block; /*changes an elements behaviour so it acts like a block-level element thus you can change width, margin, padding, and height from all sides */
+  padding: 10px;
+  border: 1px solid #e4ebf0;
+  border-radius: 20px;
+  text-align: center
+}
+
+/* Blog Post Styling */
+
+#iphone, #desktop {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.full-page {
+  padding: 80px 20px;
+  margin-bottom: 20px; /*20px margin between posts*/
+}
+
+#subheadings {
+  text-align: center;
+  margin-top: 50px;
+}
